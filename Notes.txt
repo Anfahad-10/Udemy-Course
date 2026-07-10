@@ -1,0 +1,32 @@
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Package.json 
+
+{
+  "name": "udemy-class", /*This is where you define the name of your project. While it can be changed, it may have significance for certain applications or repositories.*/
+  "private": true, /* The private field indicates whether the project can be published as a public package on npm. In many cases, for internal projects, this is set to true.*/
+  "version": "0.0.0", /*The version field follows the Semantic Versioning (semver) system, which helps manage dependencies and updates. */
+  "type": "module", /* */
+  "scripts": {
+    "dev": "vite", 
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {   /* This section lists the libraries required for your project to run. For React apps, this typically includes react and react-dom. */
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {      /* These are essential for development purposes (like testing and linting) but are not needed in production. They help in building and maintaining the application during the development phase.*/
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.3",
+    "eslint": "^10.6.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.3",
+    "globals": "^17.7.0",
+    "vite": "^8.1.1"
+  }
+}
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
