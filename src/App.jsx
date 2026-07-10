@@ -8,7 +8,10 @@ function App() {
 
 
   return 
+    <>
     <h1>Learn React with Chai Code</h1>
+    <p>Welcome to your React app! </p>
+    </>
  
 }
 
