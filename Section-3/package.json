@@ -1,19 +1,19 @@
 {
-  "name": "udemy-class",
-  "private": true, 
-  "version": "0.0.0", 
-  "type": "module", 
+  "name": "section-3",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "dev": "vite", 
+    "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
-  "dependencies": {   
+  "dependencies": {
     "react": "^19.2.7",
     "react-dom": "^19.2.7"
   },
-  "devDependencies": {    
+  "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
